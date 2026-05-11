@@ -1,0 +1,3 @@
+## 2026-05-11 - Accessibility of Icon Action Groups
+**Learning:** The application uses `opacity-0 group-hover:opacity-100` for action buttons inside cards. This completely hides the actions from keyboard navigation. Furthermore, icon-only buttons lacked standard `aria-label` and standard focus styles (`focus-visible`).
+**Action:** Always add `focus-within:opacity-100` along with `opacity-0 group-hover:opacity-100` so keyboard users can access hidden action bars. Always assign `aria-label` and `focus-visible:ring-2 focus-visible:outline-none` (with an appropriate ring color like `focus-visible:ring-white/50` or `focus-visible:ring-red-400`) to icon-only buttons.
