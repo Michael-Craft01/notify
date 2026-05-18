@@ -1,0 +1,3 @@
+## 2024-05-18 - Missing ARIA labels and focus states on AssignmentCard buttons
+**Learning:** Icon-only buttons in `AssignmentCard` component (Edit and Delete) were missing `aria-label`s, breaking accessibility for screen readers. Furthermore, hover-dependent visibility (`opacity-0 group-hover:opacity-100`) made these buttons inaccessible to keyboard-only users who tab to them.
+**Action:** Always include `aria-label` for icon-only buttons. Always pair `group-hover:opacity-100` with `focus-within:opacity-100` (or similar focus-based visibility) to ensure interactive elements become visible and usable upon keyboard focus, especially within list items or cards.
