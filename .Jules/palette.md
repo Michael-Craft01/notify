@@ -1,0 +1,3 @@
+## 2024-05-22 - State-based toggles and multi-state groups
+**Learning:** In the project's UI, there is a recurring pattern of multi-state toggles (like view switchers and filter pills) acting as tab groups or toggle groups without standard ARIA state attributes. Relying solely on visual changes (like CSS classes) leaves screen reader users without context of the current selection.
+**Action:** When working with filter pills or view switchers, ensure they are wrapped in a container with `role="group"` and an `aria-label`, and use `aria-pressed={condition}` on the buttons themselves to indicate the active state to assistive technologies.
