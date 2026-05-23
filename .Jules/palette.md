@@ -1,0 +1,3 @@
+## 2024-05-23 - Accessibility Patterns for Multi-state Toggles and Hidden Action Groups
+**Learning:** Multi-state toggle groups (like View Switchers or Filter Pills) require `role="group"` on the container with an `aria-label`, plus `aria-pressed` states on the individual buttons to effectively communicate their state to screen readers. Furthermore, interactive elements that are revealed via hover (e.g., `group-hover:opacity-100`) must be paired with `focus-within:opacity-100` so they remain accessible to keyboard-only users who tab into them.
+**Action:** Always wrap custom multi-toggle buttons in a `role="group"` and use `aria-pressed`. Add `focus-within:opacity-100` along with `group-hover:opacity-100` to action containers.
