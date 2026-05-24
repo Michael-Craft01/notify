@@ -1,0 +1,3 @@
+## 2026-05-24 - [AssignmentContainer Toggles Accessibility]
+**Learning:** Icon-only view switchers and horizontal filter pills in Next.js/Tailwind lack semantic meaning for screen readers and miss visual focus indicators for keyboard navigation.
+**Action:** Always wrap multi-state toggles (like list/grid views or category filters) in a container with `role="group"` and a descriptive `aria-label`. Additionally, set `aria-pressed` on the active toggle button to convey state, and enforce keyboard accessibility using `focus-visible:ring-2 focus-visible:outline-none` utilities with an appropriate ring color.
