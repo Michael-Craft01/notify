@@ -1,0 +1,3 @@
+## 2026-05-26 - Interactive Multi-state Groups
+**Learning:** For accessibility on multi-state interactive groups (like view modes or filter pills), buttons lack proper context without structural groups. While `aria-pressed` tells you if it's active, the screen reader doesn't know what set of choices the button belongs to or what the set does.
+**Action:** When creating toggle buttons or filter pills, wrap them in a container with `role="group"` and a descriptive `aria-label`, and always use `aria-pressed` on the buttons themselves. Also include consistent `focus-visible:ring-2` styles so keyboard users can navigate these groups.
