@@ -1,0 +1,3 @@
+## 2025-02-12 - Added ARIA Labels and Focus States to Modal Close Buttons
+**Learning:** Found a recurring accessibility pattern where icon-only `X` (close/dismiss) buttons in modal components across the application lacked `aria-label`s and visible focus states for keyboard navigation.
+**Action:** Consistently use `aria-label` with descriptive text (e.g., "Close modal", "Dismiss install prompt") and `focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-white/50` on all icon-only interactive elements to ensure accessibility for screen reader and keyboard users while maintaining the dark theme aesthetics.

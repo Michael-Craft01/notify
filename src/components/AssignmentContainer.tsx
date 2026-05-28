@@ -62,8 +62,9 @@ export default function AssignmentContainer({
                         />
                         {searchQuery && (
                             <button 
+                                aria-label="Clear search"
                                 onClick={() => setSearchQuery('')}
-                                className="absolute right-3 top-1/2 -translate-y-1/2 text-white/20 hover:text-white transition-colors"
+                                className="absolute right-3 top-1/2 -translate-y-1/2 text-white/20 hover:text-white transition-colors rounded-sm focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-white/50"
                             >
                                 <X size={14} />
                             </button>
