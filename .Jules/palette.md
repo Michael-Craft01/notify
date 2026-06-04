@@ -1,0 +1,3 @@
+## 2024-06-04 - [Missing Focus Within States]
+**Learning:** For floating action elements in this design system (like the edit/delete options in `AssignmentCard`), they are often hidden by default (`opacity-0`) and only revealed on hover (`group-hover:opacity-100`). This completely breaks keyboard navigation because focused items remain invisible to the user.
+**Action:** When inspecting visually hidden or hover-dependent UI actions, always pair `group-hover:opacity-100` with `group-focus-within:opacity-100` (or `focus-within:opacity-100` depending on container setup) to ensure keyboard accessibility.
