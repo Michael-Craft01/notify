@@ -1,0 +1,3 @@
+## 2024-05-10 - Accessible State Toggles & Actions
+**Learning:** Icon-only buttons often lack `aria-label`s, but more importantly, interactive state toggles (like view switchers or expand/collapse buttons) frequently lack standard ARIA state attributes (`aria-expanded`, `aria-pressed`). In combination with missing `focus-within:opacity-100` on hover-revealed action groups, these omissions severely degrade keyboard and screen-reader usability.
+**Action:** Always ensure hover-revealed action containers include `focus-within:opacity-100` so keyboard users can discover them. Pair multi-state toggle groups with `role="group"` + `aria-label`, bind state changes to `aria-pressed`, and bind visibility toggles to `aria-expanded`.

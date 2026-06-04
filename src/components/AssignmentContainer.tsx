@@ -71,18 +71,20 @@ export default function AssignmentContainer({
                     </div>
 
                     {/* View Switcher */}
-                    <div className="flex items-center p-1 bg-white/5 border border-white/5 rounded-xl">
+                    <div className="flex items-center p-1 bg-white/5 border border-white/5 rounded-xl" role="group" aria-label="View mode">
                         <button
                             onClick={() => setViewMode('list')}
-                            className={`p-2 rounded-lg transition-all ${viewMode === 'list' ? 'bg-white/10 text-white' : 'text-white/30 hover:text-white/60'}`}
-                            title="List View"
+                            className={`p-2 rounded-lg transition-all focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-white/50 ${viewMode === 'list' ? 'bg-white/10 text-white' : 'text-white/30 hover:text-white/60'}`}
+                            aria-label="List View"
+                            aria-pressed={viewMode === 'list'}
                         >
                             <List size={16} />
                         </button>
                         <button
                             onClick={() => setViewMode('grid')}
-                            className={`p-2 rounded-lg transition-all ${viewMode === 'grid' ? 'bg-white/10 text-white' : 'text-white/30 hover:text-white/60'}`}
-                            title="Grid View"
+                            className={`p-2 rounded-lg transition-all focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-white/50 ${viewMode === 'grid' ? 'bg-white/10 text-white' : 'text-white/30 hover:text-white/60'}`}
+                            aria-label="Grid View"
+                            aria-pressed={viewMode === 'grid'}
                         >
                             <LayoutGrid size={16} />
                         </button>
