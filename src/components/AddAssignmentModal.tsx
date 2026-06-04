@@ -198,7 +198,7 @@ export default function AddAssignmentModal({ userId }: { userId: string }) {
                                     ))}
                                 </div>
 
-                                <button onClick={handleClose} className="btn-ghost h-8 w-8 rounded-xl flex items-center justify-center bg-white/5 hover:bg-white/10">
+                                <button aria-label="Close modal" onClick={handleClose} className="btn-ghost h-8 w-8 rounded-xl flex items-center justify-center bg-white/5 hover:bg-white/10 focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-white/50">
                                     <X size={15} />
                                 </button>
                             </div>

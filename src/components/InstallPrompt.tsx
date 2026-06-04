@@ -99,8 +99,9 @@ export default function InstallPrompt() {
                         </button>
                     )}
                     <button
+                        aria-label="Dismiss install prompt"
                         onClick={() => setIsVisible(false)}
-                        className="p-2 text-white/20 hover:text-white transition-colors"
+                        className="p-2 text-white/20 hover:text-white transition-colors rounded-lg focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-white/50"
                     >
                         <X size={16} />
                     </button>
