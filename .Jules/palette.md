@@ -1,0 +1,3 @@
+## 2024-05-24 - Accessibility: Focus Management and ARIA Semantics
+**Learning:** Using `opacity-0 group-hover:opacity-100` for interactive button groups hides them from keyboard-only users unless `focus-within:opacity-100` is also included. In addition, multi-state or expandable elements often lack the crucial `aria-expanded` attribute, leaving screen readers unaware of the element's current state.
+**Action:** When creating hover-visible action containers (like Edit/Delete buttons), always append `focus-within:opacity-100`. Additionally, ensure state-toggling buttons explicitly bind an `aria-expanded` attribute and dynamic `aria-label` attributes.
