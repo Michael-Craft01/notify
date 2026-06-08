@@ -1,0 +1,3 @@
+## 2026-06-08 - Keyboard accessibility for hidden UI actions
+**Learning:** Actions hidden via hover styles (e.g. `opacity-0 group-hover:opacity-100`) become invisible traps for keyboard users because tabbing into them doesn't trigger the hover state. Toggle buttons without `aria-expanded` also hide their current state from screen readers.
+**Action:** Always pair `group-hover:opacity-100` with `focus-within:opacity-100` so actions become visible when focused, and add explicit keyboard focus indicators (`focus-visible:ring-2`). Also add `aria-expanded={isExpanded}` to all collapsible section toggle buttons.
