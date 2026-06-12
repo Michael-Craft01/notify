@@ -1,0 +1,3 @@
+## 2026-05-19 - Keyboard Accessibility in Hover-Revealed Actions
+**Learning:** Actions revealed only via `group-hover:opacity-100` remain invisible to keyboard-only users navigating via Tab unless accompanied by `focus-within:opacity-100`. Additionally, icon-only buttons in these clusters frequently lack `aria-label`s and clear focus indicators (`focus-visible:ring-2`).
+**Action:** When using `opacity-0 group-hover:opacity-100` on a container, always pair it with `focus-within:opacity-100`. Add standard `focus-visible:ring-2 focus-visible:outline-none` and `aria-label` to all internal icon buttons.
