@@ -80,6 +80,7 @@ export default function PWAInstallPrompt() {
                     </button>
                 )}
                 <button
+                    aria-label="Dismiss install prompt"
                     onClick={() => setShowPrompt(false)}
                     className="h-8 w-8 rounded-lg flex items-center justify-center text-[var(--color-text-dim)] hover:text-white hover:bg-[var(--color-surface-2)] transition-colors shrink-0 ml-1"
                 >

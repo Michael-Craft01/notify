@@ -179,7 +179,7 @@ export default function TimetableUploadModal() {
                                 </h3>
                                 <p className="text-xs text-white/40 mt-0.5">Upload a photo or paste text to automate reminders</p>
                             </div>
-                            <button onClick={() => setIsOpen(false)} className="h-8 w-8 rounded-full bg-white/5 flex items-center justify-center hover:bg-white/10 transition-colors">
+                            <button aria-label="Close modal" onClick={() => setIsOpen(false)} className="h-8 w-8 rounded-full bg-white/5 flex items-center justify-center hover:bg-white/10 transition-colors">
                                 <X size={18} />
                             </button>
                         </div>
