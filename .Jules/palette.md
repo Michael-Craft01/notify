@@ -1,0 +1,3 @@
+## 2026-05-20 - Hover-revealed interactive containers need `focus-within` for keyboard accessibility
+**Learning:** Containers that reveal interactive elements (like icon-only Edit/Delete buttons) only on mouse hover (`opacity-0 group-hover:opacity-100`) remain completely hidden and inaccessible to keyboard-only users navigating via the Tab key, even when the buttons inside receive focus.
+**Action:** When creating hover-revealed action containers, always pair `group-hover:opacity-100` with `focus-within:opacity-100` to ensure the container becomes visible when a keyboard user tabs into any element inside it. Always add `aria-label` and explicit `focus-visible:ring-2` states to the buttons themselves.
