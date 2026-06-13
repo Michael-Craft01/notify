@@ -1,0 +1,3 @@
+## 2024-06-13 - Focus Styles for Hover-Based Action Containers
+**Learning:** In interactive components like cards, action buttons (like Edit/Delete) are often visually hidden by default and shown only on hover (`opacity-0 group-hover:opacity-100`). This completely hides them from keyboard-only users navigating via tab.
+**Action:** Always pair `group-hover:opacity-100` with `focus-within:opacity-100` on the container, and ensure the inner buttons have proper focus styles (`focus-visible:ring-2`, etc.). This ensures the actions become visible when a user tabs into any element within that container.
