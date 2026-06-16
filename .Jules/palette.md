@@ -1,0 +1,3 @@
+## 2024-03-01 - Focus Visible Visibility for Hover States
+**Learning:** When using `group-hover:opacity-100` (or similar hover-based visibility classes) to hide action buttons until hovered, keyboard-only users cannot see or tab into the buttons. Using `focus-within:opacity-100` alongside the hover class ensures the action buttons become visible when any element inside the group receives keyboard focus.
+**Action:** Always pair hover-based visibility toggles (`group-hover:opacity-100`) with focus-based visibility toggles (`focus-within:opacity-100`) for interactive elements to ensure full keyboard accessibility.
