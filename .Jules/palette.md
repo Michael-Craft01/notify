@@ -1,0 +1,3 @@
+## 2024-05-24 - Accessible Hover Actions Pattern
+**Learning:** Hover-only actions (like edit/delete menus) that rely on `group-hover:opacity-100` are completely inaccessible to keyboard users because they cannot be seen when tabbed into. Adding `aria-labels` to icon-only buttons inside these containers is not enough if the container itself remains invisible during focus.
+**Action:** Always combine `group-hover:opacity-100` with `focus-within:opacity-100` on the parent container of interactive elements to ensure actions become visible when a keyboard user tabs into any element within that container.
