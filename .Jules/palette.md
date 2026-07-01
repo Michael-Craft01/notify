@@ -1,0 +1,3 @@
+## 2025-07-01 - Invisible-until-hover UI actions need keyboard focus visibility
+**Learning:** Action buttons in AssignmentCard were nested in a container that only became visible on hover (`opacity-0 group-hover:opacity-100`). This made them completely inaccessible to keyboard users tabbing through the interface, as the buttons would receive focus but remain visually hidden.
+**Action:** Always pair hover-based visibility classes with focus-within based visibility (`group-hover:opacity-100 focus-within:opacity-100`) on the parent container to ensure the entire action block becomes visible when any of its child interactive elements receive keyboard focus. Pair with proper `focus-visible` styles on the interactive elements themselves.
