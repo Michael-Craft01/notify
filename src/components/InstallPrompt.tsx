@@ -99,6 +99,7 @@ export default function InstallPrompt() {
                         </button>
                     )}
                     <button
+                        aria-label="Close install prompt"
                         onClick={() => setIsVisible(false)}
                         className="p-2 text-white/20 hover:text-white transition-colors"
                     >
