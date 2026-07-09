@@ -1,0 +1,3 @@
+## 2024-07-09 - Accessible Actions on Hover
+**Learning:** Actions revealed only on hover (like Edit/Delete on cards) are inaccessible to keyboard users unless explicitly managed. The `opacity-0 group-hover:opacity-100` pattern breaks tab navigation because elements are visually hidden but still technically focusable (or conversely, not visible when focused).
+**Action:** Always combine `group-hover:opacity-100` with `focus-within:opacity-100` on the container for interactive elements. Additionally, ensure icon-only buttons within these containers have `aria-label`s and clear `focus-visible` states so users know what they are interacting with when it appears.
