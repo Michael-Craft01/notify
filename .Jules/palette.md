@@ -1,0 +1,3 @@
+## 2024-05-18 - [Ensure keyboard accessibility for hover-revealed containers]
+**Learning:** Containers that reveal interactive elements on hover (like `group-hover:opacity-100`) become inaccessible to keyboard users because tabbing into the hidden elements does not trigger the hover state, leaving them invisible. Also missing focus visible outlines makes it impossible to know where focus is.
+**Action:** Always include `focus-within:opacity-100` alongside `group-hover:opacity-100` for containers with interactive elements. Ensure individual interactive elements inside have appropriate `focus-visible` styles like `focus-visible:ring-2 focus-visible:outline-none` so keyboard navigation is visible.
