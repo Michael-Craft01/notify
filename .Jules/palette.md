@@ -1,0 +1,3 @@
+## 2024-07-17 - Action Button Accessibility
+**Learning:** When using `opacity-0 group-hover:opacity-100` for action container visibility, keyboard users cannot tab to the actions unless `focus-within:opacity-100` is also included. Furthermore, icon-only action buttons require `aria-label` for screen readers and visible focus indicators (`focus-visible:ring-2`) to highlight the active state.
+**Action:** Always pair `group-hover:opacity-100` with `focus-within:opacity-100` on containers with interactive elements. Ensure all icon-only buttons receive an `aria-label` and consistent `focus-visible` styling.
