@@ -124,16 +124,18 @@ export default function AssignmentCard({
                     
                     <div className="flex items-center gap-2">
                         {isCreator && !isSlim && (
-                            <div className="flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity bg-white/5 p-1 rounded-lg mr-1">
+                            <div className="flex items-center gap-1 opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity bg-white/5 p-1 rounded-lg mr-1">
                                 <button
                                     onClick={(e) => { e.stopPropagation(); /* TODO: Edit */ }}
-                                    className="p-1 px-1.5 rounded-md hover:bg-white/10 text-white/40 hover:text-white transition-all"
+                                    aria-label="Edit assignment"
+                                    className="p-1 px-1.5 rounded-md hover:bg-white/10 text-white/40 hover:text-white transition-all focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-white/50"
                                 >
                                     <Edit2 size={12} />
                                 </button>
                                 <button
                                     onClick={(e) => { e.stopPropagation(); handleDelete() }}
-                                    className="p-1 px-1.5 rounded-md hover:bg-red-500/20 text-white/40 hover:text-red-400 transition-all"
+                                    aria-label="Delete assignment"
+                                    className="p-1 px-1.5 rounded-md hover:bg-red-500/20 text-white/40 hover:text-red-400 transition-all focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-red-400"
                                 >
                                     <Trash2 size={12} />
                                 </button>
@@ -177,7 +179,7 @@ export default function AssignmentCard({
                         <button
                             onClick={() => handleStatusUpdate(status === 'not_started' ? 'in_progress' : 'finished')}
                             disabled={isPending}
-                            className={`btn-primary rounded-lg ${isSlim ? 'px-3 py-1 text-[11px]' : 'px-5 py-2 text-sm'} shadow-sm`}
+                            className={`btn-primary rounded-lg ${isSlim ? 'px-3 py-1 text-[11px]' : 'px-5 py-2 text-sm'} shadow-sm focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-orange/50`}
                         >
                             {isPending ? <Loader2 size={isSlim ? 12 : 16} className="animate-spin" /> :
                                 status === 'not_started' ? 'Begin' : 'Done'}
@@ -196,7 +198,9 @@ export default function AssignmentCard({
                         )}
                         <button
                             onClick={() => setExpanded(!expanded)}
-                            className={`btn-ghost ${isSlim ? 'p-1.5' : 'p-2'} rounded-lg text-white/30 hover:text-white transition-all transform active:scale-95`}
+                            aria-expanded={expanded}
+                            aria-label={expanded ? 'Hide details' : 'Show details'}
+                            className={`btn-ghost ${isSlim ? 'p-1.5' : 'p-2'} rounded-lg text-white/30 hover:text-white transition-all transform active:scale-95 focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-white/50`}
                             title={expanded ? 'Hide Details' : 'Show Details'}
                         >
                             {expanded ? <ChevronUp size={isSlim ? 16 : 20} /> : <ChevronDown size={isSlim ? 16 : 20} />}
