@@ -1,0 +1,3 @@
+## 2025-01-20 - Adding keyboard support to hover-revealed action containers
+**Learning:** Adding ARIA attributes and focus styles to elements within a `group-hover:opacity-100` container makes them accessible via keyboard, but the elements remain visually hidden because the container itself isn't receiving focus.
+**Action:** When using `group-hover:opacity-100` to reveal interactive elements on hover, always add `focus-within:opacity-100` to the same container. This ensures that when a keyboard user tabs into the hidden elements, the container becomes fully visible, making the focused elements usable.
